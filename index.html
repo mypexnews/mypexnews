@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Mypex News — Главные Новости и Обновления Сервера Майпекс</title>
+    
+    <meta name="description" content="Официальный новостной портал Mypex News. Все свежие новости, масштабные обновления, исправления багов и ивенты на сервере Майпекс в Minecraft.">
+    
+    <style>
+        :root {
+            --основной-фон: #0f1115;
+            --блок-фон: #1a1d24;
+            --акцент: #00ff9d; /* Яркий геймерский зеленый */
+            --текст: #e1e7ed;
+            --текст-серый: #8b98a5;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--основной-фон);
+            color: var(--текст);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--блок-фон);
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 2px solid #2d333f;
+        }
+        header h1 {
+            color: #fff;
+            margin: 0;
+            font-size: 2.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        header h1 span {
+            color: var(--акцент);
+        }
+        header p {
+            color: var(--текст-серый);
+            margin: 10px 0 0 0;
+            font-size: 1.2rem;
+        }
+        .контейнер {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .новость {
+            background-color: var(--блок-фон);
+            border: 1px solid #2d333f;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+            transition: transform 0.2s;
+        }
+        .новость:hover {
+            transform: translateY(-3px);
+            border-color: var(--акцент);
+        }
+        .дата {
+            font-size: 0.85rem;
+            color: var(--акцент);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .новость h2 {
+            color: #fff;
+            margin: 12px 0;
+            font-size: 1.7rem;
+        }
+        .новость p {
+            color: #ced7e0;
+            margin: 0 0 20px 0;
+            font-size: 1.05rem;
+        }
+        .кнопка {
+            display: inline-block;
+            background-color: var(--акцент);
+            color: #000;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background 0.2s, transform 0.1s;
+        }
+        .кнопка:hover {
+            background-color: #00cc7d;
+            transform: scale(1.02);
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--текст-серый);
+            font-size: 0.9rem;
+            border-top: 1px solid #2d333f;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mypex <span>News</span></h1>
+        <p>Свежие новости и разборы обновлений любимого сервера Майпекс</p>
+    </header>
+
+    <div class="контейнер">
+        
+        <div class="новость">
+            <div class="дата">Май 2026</div>
+            <h2>Глобальный апдейт портов и синхронизация!</h2>
+            <p>Разработчики совершили прорыв: теперь все порты сервера (включая популярный 19135) полностью синхронизированы. Донат, кейсы, баны и статистика игрока теперь работают без сбоев. Также в игру добавлена мощная элитная привилегия «Легионер» с крутыми бонусами!</p>
+            <a href="#" class="кнопка">Читать статью</a>
+        </div><div class="новость">
+            <div class="дата">Апрель 2026</div>
+            <h2>Комьюнити Майпекс снова растет!</h2>
+            <p>После масштабных технических работ онлайн сервера уверенно пополз вверх. Модерация усилила контроль за читерами, а администрация проекта готовит новые масштабные ивенты для игроков. Следите за обновлениями, чтобы ничего не пропустить.</p>
+            <a href="#" class="кнопка">Перейти в сообщество</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Mypex News. Все права защищены. Сайт создан фанатами игры и не связан с Mojang Studios.</p>
+    </footer>
+
+</body>
+</html>
